@@ -1,0 +1,18 @@
+# Ignore Python cache
+__pycache__/
+
+# Ignore virtual environment folders (accidentally placed in backend)
+Lib/
+Scripts/
+share/
+pyvenv.cfg
+
+
+# Ignore outputs and uploads
+output/
+runs/
+uploads/
+
+# Ignore cache/tag files
+CACHE*
+
